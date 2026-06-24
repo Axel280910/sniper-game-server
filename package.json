@@ -1,0 +1,15 @@
+{
+  "name": "sniper-game-server",
+  "version": "1.0.0",
+  "description": "Serveur WebSocket pour Sniper Game 1v1 en ligne",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}
